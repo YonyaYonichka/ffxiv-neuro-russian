@@ -1,16 +1,16 @@
 # FFXIV Neuro Russian
 
-[**Скачать локализацию 1.0.0**](https://github.com/YonyaYonichka/ffxiv-neuro-russian/releases/download/v1.0.0/FFXIV-Neuro-Russian-v1.0.0.zip)
+[**Скачать локализацию 1.0.6**](https://github.com/YonyaYonichka/ffxiv-neuro-russian/releases/download/v1.0.6/FFXIV-Neuro-Russian-v1.0.6-Setup.zip)
 
 Русский перевод Final Fantasy XIV с кириллическим шрифтом.
 
 ## Установка
 
-1. Запустите игру через XIVLauncher с Dalamud. Установите Harmonia 0.1.29.0 или новее и включите Penumbra. [Инструкция Harmonia](https://github.com/AngelicaProject/Harmonia#installing)
-2. Распакуйте скачанный архив, введите в игре `/harmonia` и импортируйте `FFXIV-Neuro-Russian.hpk`.
-3. Включите перевод в Harmonia и перезапустите игру.
+1. Подготовьте XIVLauncher с Dalamud, Harmonia 0.1.29.0 или новее и Penumbra. Назначьте коллекцию интерфейса в Penumbra. Если установили плагины впервые, запустите игру один раз, чтобы они сохранили настройки. [Инструкция Harmonia](https://github.com/AngelicaProject/Harmonia#installing)
+2. Если пользуетесь XIV Rus, отключите его плагин и мод в Penumbra. Закройте игру, распакуйте весь архив и запустите `Install.cmd`. Он подключит перевод, кириллицу и графику за один запуск.
+3. Когда установщик сообщит, что локализация активна, запустите игру.
 
-Если пользуетесь XIV Rus, отключите его плагин и мод XIV Rus в Penumbra перед переключением.
+Сборка рассчитана на английский клиент **2026.11.03.0000.0000**.
 
 ## Прогресс 1.0.0
 
