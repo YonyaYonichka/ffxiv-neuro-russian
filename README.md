@@ -5,7 +5,7 @@
 ## Скачать 1.0.16
 
 - [**Обычная установка через Dalamud**](https://github.com/YonyaYonichka/ffxiv-neuro-russian/releases/download/v1.0.16/FFXIV-Neuro-Russian-v1.0.16-Setup.zip). Для игры с Harmonia и Penumbra. Пакет подготовлен по данным английского клиента `2026.11.03.0000.0000`.
-- [**Резервная установка без Dalamud**](https://github.com/YonyaYonichka/ffxiv-neuro-russian/releases/download/v1.0.16/FFXIV-Neuro-Russian-v1.0.16-No-Dalamud.zip). Для английского клиента `2026.11.25.0000.0000` на Windows. Включает русский текст, кириллицу и графику, в том числе «Ход красного» и «Ход синего» в Тройной триаде.
+- [**Резервная установка без Dalamud**](https://github.com/YonyaYonichka/ffxiv-neuro-russian/releases/download/v1.0.16/FFXIV-Neuro-Russian-v1.0.16-No-Dalamud.zip). Для английского клиента `2026.11.25.0000.0000` на Windows. Включает русский текст, кириллицу и графику.
 
 ## Обычная установка
 
