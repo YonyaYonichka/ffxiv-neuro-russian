@@ -1,16 +1,25 @@
 # FFXIV Neuro Russian
 
-[**Скачать локализацию 1.0.6**](https://github.com/YonyaYonichka/ffxiv-neuro-russian/releases/download/v1.0.6/FFXIV-Neuro-Russian-v1.0.6-Setup.zip)
+Русский перевод Final Fantasy XIV с кириллицей и графикой интерфейса.
 
-Русский перевод Final Fantasy XIV с кириллическим шрифтом.
+## Скачать 1.0.16
 
-## Установка
+- [**Обычная установка через Dalamud**](https://github.com/YonyaYonichka/ffxiv-neuro-russian/releases/download/v1.0.16/FFXIV-Neuro-Russian-v1.0.16-Setup.zip). Для игры с Harmonia и Penumbra. Пакет подготовлен по данным английского клиента `2026.11.03.0000.0000`.
+- [**Резервная установка без Dalamud**](https://github.com/YonyaYonichka/ffxiv-neuro-russian/releases/download/v1.0.16/FFXIV-Neuro-Russian-v1.0.16-No-Dalamud.zip). Для английского клиента `2026.11.25.0000.0000` на Windows. Включает русский текст, кириллицу и графику, в том числе «Ход красного» и «Ход синего» в Тройной триаде.
 
-1. Подготовьте XIVLauncher с Dalamud, Harmonia 0.1.29.0 или новее и Penumbra. Назначьте коллекцию интерфейса в Penumbra. Если установили плагины впервые, запустите игру один раз, чтобы они сохранили настройки. [Инструкция Harmonia](https://github.com/AngelicaProject/Harmonia#installing)
-2. Если пользуетесь XIV Rus, отключите его плагин и мод в Penumbra. Закройте игру, распакуйте весь архив и запустите `Install.cmd`. Он подключит перевод, кириллицу и графику за один запуск.
+## Обычная установка
+
+1. Подготовьте XIVLauncher с Dalamud, Harmonia 0.1.29.0 или новее и Penumbra. Назначьте коллекцию интерфейса в Penumbra. При первой установке плагинов запустите игру один раз для сохранения настроек. [Инструкция Harmonia](https://github.com/AngelicaProject/Harmonia#installing)
+2. Если пользуетесь XIV Rus, отключите его плагин и мод в Penumbra. Закройте игру, распакуйте весь архив и запустите `Install.cmd`.
 3. Когда установщик сообщит, что локализация активна, запустите игру.
 
-Сборка рассчитана на английский клиент **2026.11.03.0000.0000**.
+## Зачем нужна версия без Dalamud
+
+После обновления FFXIV у Dalamud может временно отсутствовать поддержка нового клиента. В это время обычная сборка через Harmonia недоступна. Резервный установщик собирает патч из ресурсов установленной игры и подключает перевод через локальные архивы `SqPack`.
+
+Закройте игру и лаунчер, распакуйте автономный ZIP в папку с коротким путём и запустите `Enable-Russian.cmd`. Для подготовки подойдёт .NET 10, уже установленная XIVLauncher, или [Microsoft .NET 10 Runtime для Windows x64](https://dotnet.microsoft.com/download/dotnet/10.0). Подробная инструкция находится в `README.md` внутри ZIP.
+
+**Перед обновлением игры и перед возвратом к Harmonia** запустите `Restore-English.cmd` из той же папки. Для следующей версии клиента нужен совместимый выпуск. Square Enix запрещает неразрешённое изменение файлов игры. [Пользовательское соглашение](https://support.eu.square-enix.com/rule.php?id=5383&la=2&tag=users)
 
 ## Прогресс 1.0.0
 
