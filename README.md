@@ -2,12 +2,12 @@
 
 Русский перевод Final Fantasy XIV с кириллицей и графикой интерфейса.
 
-## Скачать 1.1
+## Скачать 2.1
 
 Оба архива предназначены для английского клиента FFXIV `2026.11.25.0000.0000` на Windows.
 
-- [**Обычная установка через Dalamud**](https://github.com/YonyaYonichka/ffxiv-neuro-russian/releases/download/v1.1/FFXIV-Neuro-Russian-v1.1-Setup.zip) для XIVLauncher, Harmonia и Penumbra.
-- [**Резервная установка без Dalamud**](https://github.com/YonyaYonichka/ffxiv-neuro-russian/releases/download/v1.1/FFXIV-Neuro-Russian-v1.1-No-Dalamud.zip) с русским текстом, кириллицей и графикой.
+- [**Обычная установка через Dalamud**](https://github.com/YonyaYonichka/ffxiv-neuro-russian/releases/download/v2.1/FFXIV-Neuro-Russian-v2.1-Setup.zip) для XIVLauncher, Harmonia и Penumbra.
+- [**Резервная установка без Dalamud**](https://github.com/YonyaYonichka/ffxiv-neuro-russian/releases/download/v2.1/FFXIV-Neuro-Russian-v2.1-No-Dalamud.zip) с русским текстом, кириллицей и графикой.
 
 ## Обычная установка
 
