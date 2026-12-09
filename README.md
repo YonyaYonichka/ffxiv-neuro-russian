@@ -2,12 +2,12 @@
 
 Неофициальная русская локализация Final Fantasy XIV. Включает задания и диалоги, интерфейс, кириллические шрифты и графику, в том числе 515 обновлённых баннеров.
 
-## Скачать публичный релиз 2.1
+## Скачать 1.0.139
 
 Оба архива предназначены для английского клиента FFXIV `2026.11.25.0000.0000` на Windows.
 
-- [**Обычная установка через Dalamud**](https://github.com/YonyaYonichka/ffxiv-neuro-russian/releases/download/v2.1/FFXIV-Neuro-Russian-v2.1-Setup.zip) для XIVLauncher, Harmonia и Penumbra.
-- [**Установка без Dalamud**](https://github.com/YonyaYonichka/ffxiv-neuro-russian/releases/download/v2.1/FFXIV-Neuro-Russian-v2.1-No-Dalamud.zip) с русским текстом, кириллицей и графикой.
+- [**Обычная установка через Dalamud**](https://github.com/YonyaYonichka/ffxiv-neuro-russian/releases/download/v1.0.139/FFXIV-Neuro-Russian-v1.0.139-Setup.zip) для XIVLauncher, Harmonia и Penumbra.
+- [**Установка без Dalamud**](https://github.com/YonyaYonichka/ffxiv-neuro-russian/releases/download/v1.0.139/FFXIV-Neuro-Russian-v1.0.139-No-Dalamud.zip) с русским текстом, кириллицей и графикой.
 
 ## Установка
 
@@ -20,6 +20,7 @@
 1. Установите XIVLauncher с Dalamud, Harmonia 0.1.29.0 или новее и Penumbra. Назначьте коллекцию интерфейса в Penumbra. При первой установке плагинов запустите игру один раз, чтобы сохранились настройки. [Инструкция Harmonia](https://github.com/AngelicaProject/Harmonia#installing)
 2. Если пользуетесь XIV Rus, отключите его плагин и мод в Penumbra. Закройте игру, распакуйте весь архив и запустите `Install.cmd`.
 3. Когда установщик сообщит, что локализация активна, запустите игру с английским языком клиента.
+4. Чтобы включить Shift, в настройках Dalamud откройте **Experimental → Dev Plugin Locations** и добавьте файл `item-names/NeuroItemNamePreview.dll` из распакованного архива. Дополнение версии 0.2.31 рассчитано на Dalamud API 15. [Настройки локальных плагинов Dalamud](https://dalamud.dev/faq/getting-started/#how-do-i-hot-reload-my-plugin)
 
 ### Без Dalamud
 
