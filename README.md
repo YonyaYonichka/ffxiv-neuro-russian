@@ -19,8 +19,7 @@
 
 1. Установите XIVLauncher с Dalamud, Harmonia 0.1.29.0 или новее и Penumbra. Назначьте коллекцию интерфейса в Penumbra. При первой установке плагинов запустите игру один раз, чтобы сохранились настройки. [Инструкция Harmonia](https://github.com/AngelicaProject/Harmonia#installing)
 2. Если пользуетесь XIV Rus, отключите его плагин и мод в Penumbra. Закройте игру, распакуйте весь архив и запустите `Install.cmd`.
-3. Когда установщик сообщит, что локализация активна, запустите игру с английским языком клиента.
-4. Чтобы включить Shift, в настройках Dalamud откройте **Experimental → Dev Plugin Locations** и добавьте файл `item-names/NeuroItemNamePreview.dll` из распакованного архива. Дополнение версии 0.2.31 рассчитано на Dalamud API 15. [Настройки локальных плагинов Dalamud](https://dalamud.dev/faq/getting-started/#how-do-i-hot-reload-my-plugin)
+3. Установщик подключит Shift автоматически в Dalamud API 15 и при необходимости включит Developer Mode. Когда установщик сообщит, что локализация активна, запустите игру с английским языком клиента.
 
 ### Без Dalamud
 
