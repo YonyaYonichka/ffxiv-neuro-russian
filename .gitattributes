@@ -1,0 +1,2 @@
+FFXIV-Neuro-Russian-v1.0.219-No-Dalamud.zip filter=lfs diff=lfs merge=lfs -text
+FFXIV-Neuro-Russian-v1.0.219-Dalamud.zip filter=lfs diff=lfs merge=lfs -text
